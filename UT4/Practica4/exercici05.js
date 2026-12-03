@@ -11,6 +11,10 @@ while (true) {
         sumatotal = sumatotal + nota
     }
 }
-console.log(`Nombre de notes: ${numnotes}`)
-console.log(`Suma total: ${sumatotal}`)
-console.log(`Mitjana: ${sumatotal / numnotes}`)
+if (numnotes != 0) {
+    console.log(`Nombre de notes: ${numnotes}`)
+    console.log(`Suma total: ${sumatotal}`)
+    console.log(`Mitjana: ${sumatotal / numnotes}`)
+} else {
+    console.log("No s'ha introduit cap nota: no es pot calcular la mitjana.")
+}
