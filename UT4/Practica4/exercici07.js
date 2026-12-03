@@ -1,5 +1,4 @@
 const prompt = require("prompt-sync")();
-
 let num;
 do {
 console.log("===== Netllevant =====")
