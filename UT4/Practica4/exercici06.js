@@ -1,11 +1,9 @@
 const prompt = require("prompt-sync")();
-
+let edat;
 do {
-let edat = Number(prompt("Introdueix la teva edat: "))
-if (edat >= 16 && edat <= 100) {
-    break;
-} else {
-    console.log("Edat incorrecta. Torna-ho a provar.")
+edat = Number(prompt("Introdueix la teva edat: "))
+if (edat <= 16 || edat >= 100) {
+      console.log("Edat incorrecta. Torna-ho a provar.")
 }
-} while (true)
+} while (edat <= 16 || edat >= 100)
 console.log("Edat registrada correctament!")
