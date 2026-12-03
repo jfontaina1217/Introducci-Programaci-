@@ -1,5 +1,4 @@
 const prompt = require("prompt-sync")();
-
 let numnotes = 0
 let sumatotal = 0
 while (true) {
