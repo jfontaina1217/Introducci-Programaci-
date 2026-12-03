@@ -1,4 +1,5 @@
 const prompt = require("prompt-sync")();
+
 let edat;
 do {
 edat = Number(prompt("Introdueix la teva edat: "))
