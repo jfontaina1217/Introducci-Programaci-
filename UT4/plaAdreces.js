@@ -5,6 +5,7 @@ console.log("=== PLA D'ADREÇAMENT · NETLLEVANT ===")
 let terceroctet;
 let numeroclases;
 let equipsaula;
+let fila = ""
 
 do {
     terceroctet = Number(prompt("Tercer octet de la xarxa (192.168.x.0): "))
@@ -26,10 +27,28 @@ do {
     console.log("Nombre introduit incorrecte")
 } while (true)
 
-for (let i = 1;  i < numeroclases; i++) {
-    console.log(`--- Aula ${i} · Xarxes ---`)
+for (let i = 1;  i <= numeroclases; i++) {
+    if (i == 1) {
+        Aula = "Xarxes"
+    } else if (i == 2) {
+        Aula = "Sistemes"
+    } else if (i == 3) {
+        Aula = "Programació"
+    } else if (i == 4) {
+        Aula = "Taller"
+    }
+    console.log(`--- Aula ${i} · ${Aula} ---`)
     console.log(`Impressora --> 192.168.${terceroctet}.${50 * i}`)
-    for (let j = 1; j < equipsaula; j++) {
+    for (let j = 1; j <= equipsaula; j++) {
         console.log(`A${i}-PC${j} --> 192.168.${terceroctet}.${50 * i + j}`)
     }
+    console.log("Distribució:")
+    for (let n = 1; n <= equipsaula; n++) {
+        fila = fila + `[${n}]`
+        if (n % 5 == 0 || n == equipsaula) {
+            console.log(fila)
+            fila = ""
+        }
+    }
+    console.log("")
 }
