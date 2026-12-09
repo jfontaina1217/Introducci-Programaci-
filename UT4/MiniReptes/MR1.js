@@ -7,14 +7,14 @@ console.log("=== MONITOR DE CONNEXIÓ · NETLLEVANT ===")
 
 let mesures;
 
-while(true) {
+do {
     mesures = Number(prompt("Quantes mesures es volen fer? indica un nombre entre 3 i 10: "))
     if (mesures >= MINIM && mesures <= MAXIM) {
         break;
     } else {
         console.log("Numero invalido")
     }
-}
+} while (true)
 
 let numfallos = 0
 let paquetesenviados = 0
