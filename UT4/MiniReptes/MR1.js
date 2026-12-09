@@ -49,6 +49,7 @@ for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
                     mesurahastag = String(mesurahastag) + "#"
                 }
                 console.log(`Mesura 1:${mesurahastag} ${ping} ms`)
+                mesurahastag = ""
                 break;
             }
         } else {
