@@ -23,7 +23,7 @@ let paquetesperdidos = 0
 let pingminim = 0
 let pingmaxim = 0
 let sumapings = 0
-
+let mesurahastag = ""
 for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
     while (true) {
         let ping = Number(prompt(`Introdueix el ping de la mesura ${mesuresfetes}: `))
@@ -32,6 +32,7 @@ for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
                 numfallos++
                 paquetesenviados++
                 paquetesperdidos++
+                console.log(`Mesura ${mesuresfetes}: PERDUT`)
                 break;
             } else {
                 if (ping < pingminim || pingminim == 0){
@@ -44,6 +45,10 @@ for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
                 paquetesenviados++
                 paquetesrecibidos++
                 sumapings = sumapings + ping
+                for (let j = 0; j < ping; j = j + 10) {
+                    mesurahastag = String(mesurahastag) + "#"
+                }
+                console.log(`Mesura 1:${mesurahastag} ${ping} ms`)
                 break;
             }
         } else {
