@@ -69,6 +69,7 @@ switch (seleccio) {
             case 1:
                 preuticket = preuticket + (quantitat * preu1)
                 quantitatticket = quantitatticket + quantitat
+                console.log(quantitatticket)
                 console.log(`Afegit: ${quantitat} x ${producte1} = ${quantitat * preu1}`)
                 break;
             case 2:

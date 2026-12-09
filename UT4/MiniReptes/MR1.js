@@ -45,8 +45,10 @@ for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
                 paquetesenviados++
                 paquetesrecibidos++
                 sumapings = sumapings + ping
-                for (let j = 0; j < ping; j = j + 10) {
-                    mesurahastag = String(mesurahastag) + "#"
+                if (ping >= 10) {
+                    for (let j = 0; j < ping; j = j + 10) {
+                     mesurahastag = String(mesurahastag) + "#"
+                    }
                 }
                 console.log(`Mesura 1:${mesurahastag} ${ping} ms`)
                 mesurahastag = ""
