@@ -24,6 +24,7 @@ let pingminim = 0
 let pingmaxim = 0
 let sumapings = 0
 let mesurahastag = ""
+let pinghastag = 0
 for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
     while (true) {
         let ping = Number(prompt(`Introdueix el ping de la mesura ${mesuresfetes}: `))
@@ -46,7 +47,8 @@ for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
                 paquetesrecibidos++
                 sumapings = sumapings + ping
                 if (ping >= 10) {
-                    for (let j = 0; j < ping; j = j + 10) {
+                    pinghastag = ping / 10
+                    for (let j = 0; j < Math.floor(pinghastag).toFixed(0); j++) {
                      mesurahastag = String(mesurahastag) + "#"
                     }
                 }

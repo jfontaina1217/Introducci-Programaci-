@@ -65,33 +65,27 @@ switch (seleccio) {
             if (quantitat > 0) break;
             console.log("La quantitat ha de ser 1 o més.")
         }
-        switch (producteseleccionat) {
-            case 1:
-                preuticket = preuticket + (quantitat * preu1)
-                quantitatticket = quantitatticket + quantitat
-                console.log(quantitatticket)
-                console.log(`Afegit: ${quantitat} x ${producte1} = ${quantitat * preu1}`)
-                break;
-            case 2:
-                preuticket = preuticket + (quantitat * preu2)
-                quantitatticket = quantitatticket + quantitat
-                console.log(`Afegit: ${quantitat} x ${producte2} = ${quantitat * preu2}`)
-                break;
-            case 3:
-                preuticket = preuticket + (quantitat * preu3)
-                quantitatticket = quantitatticket + quantitat
-                console.log(`Afegit: ${quantitat} x ${producte3} = ${quantitat * preu3}`)
-                break;
-            case 4:
-                preuticket = preuticket + (quantitat * preu4)
-                quantitatticket = quantitatticket + quantitat
-                console.log(`Afegit: ${quantitat} x ${producte4} = ${quantitat * preu4}`)
-                break;
-            case 5:
-                preuticket = preuticket + (quantitat * preu5)
-                quantitatticket = quantitatticket + quantitat
-                console.log(`Afegit: ${quantitat} x ${producte5} = ${quantitat * preu5}`)
-                break;
+        
+        if (producteseleccionat == 1) {
+            preuticket = preuticket + (quantitat * preu1)
+            quantitatticket = quantitatticket + quantitat
+            console.log(`Afegit: ${quantitat} x ${producte1} = ${quantitat * preu1}`)
+        } else if (producteseleccionat == 2) {
+            preuticket = preuticket + (quantitat * preu2)
+            quantitatticket = quantitatticket + quantitat
+            console.log(`Afegit: ${quantitat} x ${producte2} = ${quantitat * preu2}`)
+        } else if (producteseleccionat == 3) {
+            preuticket = preuticket + (quantitat * preu3)
+            quantitatticket = quantitatticket + quantitat
+            console.log(`Afegit: ${quantitat} x ${producte3} = ${quantitat * preu3}`)
+        } else if (producteseleccionat == 4) {
+            preuticket = preuticket + (quantitat * preu4)
+            quantitatticket = quantitatticket + quantitat
+            console.log(`Afegit: ${quantitat} x ${producte4} = ${quantitat * preu4}`)
+        } else if (producteseleccionat == 5) {
+            preuticket = preuticket + (quantitat * preu5)
+            quantitatticket = quantitatticket + quantitat
+            console.log(`Afegit: ${quantitat} x ${producte5} = ${quantitat * preu5}`)
         }
         break;
     case 2:
