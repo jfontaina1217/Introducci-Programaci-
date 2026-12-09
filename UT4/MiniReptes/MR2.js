@@ -17,7 +17,8 @@ let preu4 = 8
 let producte5 = "Memòria USB"
 let preu5 = 12
 
-
+let quantitatticket = 0
+let preuticket = 0
 
 do {
 console.log("=== CAIXA · NETLLEVANT ===")
@@ -29,8 +30,6 @@ seleccio = Number(prompt("Opció: "))
 
 let producteseleccionat;
 let quantitat;
-let quantitatticket = 0
-let preuticket = 0
 
 console.log("")
 switch (seleccio) {
